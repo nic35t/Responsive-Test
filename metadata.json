@@ -1,0 +1,5 @@
+{
+  "name": "ResponsiveTester",
+  "description": "A modern, trendy responsive website testing tool allowing developers to preview URLs simultaneously on mobile, tablet, and desktop viewports with a sleek, dark-themed UI.",
+  "requestFramePermissions": []
+}
